@@ -8,7 +8,6 @@ Funkcje jakie będą dostępne to:
 
 Samochód dostępny w salonie ma następujące pola:
 * Marka
-* Model
 * Rocznik
 * Typ silnika (Benzyna, Diezel, Inny)
 * Cena
